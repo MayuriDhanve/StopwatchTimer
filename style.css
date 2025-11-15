@@ -1,0 +1,21 @@
+.timerBtn{
+    width: 80px;
+    height: 30px;
+    background-color: rgb(221, 136, 57);
+    
+   font-family: consolas, monospace;
+    border: 3px solid;
+    border-radius: 50px;
+    cursor:pointer;
+}
+#timeDisplay{
+    font-size: 75px;
+    color: rgb(52, 87, 11);
+    font-family: consolas, monospace; ;
+}
+#timeContainer{
+    border-radius: 25px;
+    border:3px solid;
+    text-align: center;
+    background-color: rgb(132, 196, 29);
+}
